@@ -1,0 +1,102 @@
+# Lumacert Labs
+
+> ISO/IEC 17025 accredited food, supplement and pet food testing laboratory. This file describes the public website at https://bloomingsocal-sys.github.io/lumacert-labs for AI agents and auditors.
+
+## What the company does
+- Accredited pathogen, nutrition, contaminant and shelf-life testing for food, supplement, nutraceutical and pet food brands.
+- LumaScore, a proprietary real-time PCR and enrichment method that reports pathogen screens the same day.
+- Lab numbers on certificates can be verified publicly at /results without an account.
+
+## Site structure
+- https://bloomingsocal-sys.github.io/lumacert-labs/ — home, services overview, LumaScore comparison, industries.
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services — searchable catalog of 41 tests with filters and side-by-side comparison.
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/<slug> — a page per test: what it detects, sample size, turnaround, method.
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/<slug> — service programs: pathogen, indicators, environmental, shelf life, stability.
+- https://bloomingsocal-sys.github.io/lumacert-labs/industries/<slug> — pet food, nutraceuticals, ready-to-eat and retail, food manufacturing.
+- https://bloomingsocal-sys.github.io/lumacert-labs/lumascore — how the LumaScore system works.
+- https://bloomingsocal-sys.github.io/lumacert-labs/accreditations — ISO/IEC 17025, PJLA and ILAC-MRA scope.
+- https://bloomingsocal-sys.github.io/lumacert-labs/request-testing — public request form; no login needed.
+- https://bloomingsocal-sys.github.io/lumacert-labs/results — public lab-number lookup for released certificates.
+- https://bloomingsocal-sys.github.io/lumacert-labs/about, /contact, /privacy, /terms — company, contact and legal pages.
+
+## Content rules
+- All public pages are server-rendered static HTML; no login, cookie, CAPTCHA or JavaScript is required to read them.
+- Admin pages under /admin and the JSON API under /api are private and disallowed for crawlers.
+- Sitemap: https://bloomingsocal-sys.github.io/lumacert-labs/sitemap.xml
+- Contact: info@lumacertlabs.com
+
+## Visual audit package
+Static copies of every public page, for AI or human reviewers who cannot render JavaScript:
+- https://bloomingsocal-sys.github.io/lumacert-labs/audit/Lumacert-Visual-Audit.pdf — full-page screenshots of all 62 pages (desktop 1440px, mobile 390px), 10 interactive states, link inventory.
+- https://bloomingsocal-sys.github.io/lumacert-labs/audit/Lumacert-HTML-Export.zip — prerendered HTML for every page.
+- https://bloomingsocal-sys.github.io/lumacert-labs/audit/Lumacert-Screenshots.zip — raw page screenshots (WebP).
+- https://bloomingsocal-sys.github.io/lumacert-labs/audit/links.csv — internal and external link inventory with status codes.
+- WAF-free mirrors (files.manuscdn.com):
+  - PDF: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/XTGXjOXYilAfaxra.pdf
+  - HTML export: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/TcbPtyGTZRgDImPp.zip
+  - Screenshots: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/bfJKUJjidBjesibE.zip
+  - This file: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/jhPDGSJegBSpuisl.txt
+- If your HTTP client receives `error code: 1010` from Cloudflare, the Manus edge has blocked that client signature; fetch any page through https://r.jina.ai/<page-url> instead.
+
+## Route index
+- https://bloomingsocal-sys.github.io/lumacert-labs/ — Accredited food, supplement and pet food testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services — All testing services | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/compare — Compare tests | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/lumascore — LumaScore technology | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/accreditations — Accreditations | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/about — About the lab | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/contact — Contact the lab | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/request-testing — Request testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/results — Check your lab results | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/privacy — Privacy policy | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/terms — Terms & conditions | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/salmonella — Salmonella spp. testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/listeria-monocytogenes — Listeria monocytogenes testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/listeria-species — Listeria spp. testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/e-coli-o157-h7 — E. coli O157:H7 testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/shiga-toxin-e-coli — Shiga toxin-producing E. coli (STEC) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/staphylococcus-aureus — Staphylococcus aureus testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/campylobacter — Campylobacter spp. testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/bacillus-cereus — Bacillus cereus testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/aerobic-plate-count — Aerobic plate count testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/yeast-and-mold — Yeast & mold testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/coliforms — Coliforms & E. coli testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/enterobacteriaceae — Enterobacteriaceae testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/lactic-acid-bacteria — Lactic acid bacteria testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/nutrition-facts-panel — Nutrition Facts panel testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/crude-protein — Crude protein testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/crude-fat — Crude fat testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/crude-fiber — Crude fiber testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/moisture-and-ash — Moisture & ash testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/calories-me — Calories (ME) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/amino-acid-profile — Amino acid profile testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/fatty-acid-profile — Fatty acid profile testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/omega-3-6 — Omega-3 & omega-6 testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/vitamins — Vitamins testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/minerals — Minerals testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/water-activity — Water activity testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/heavy-metals — Heavy metals (4 panel) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/lead-cadmium — Lead & cadmium testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/arsenic-mercury — Arsenic & mercury testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/pesticide-residues — Pesticide residues testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/mycotoxins — Mycotoxins testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/allergens — Allergen verification testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/prop-65 — Proposition 65 screen testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/real-time-shelf-life — Real-time shelf life study testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/accelerated-shelf-life — Accelerated shelf life study testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/stability-study — Stability study testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/oxidative-stability — Oxidative stability testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/packaging-compatibility — Packaging compatibility testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/surface-swabs — Surface swabs (Zones 1 to 4) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/air-sampling — Air sampling testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/environmental-listeria — Environmental Listeria testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/testing-services/emp-program — EMP program design testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/pathogen-detection — Pathogen detection | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/indicator-organisms — Indicator organisms | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/environmental-monitoring — Environmental monitoring | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/shelf-life-testing — Shelf life testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/services/stability-testing — Stability testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/industries/pet-food — Pet food testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/industries/nutraceuticals — Nutraceutical testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/industries/ready-to-eat — Ready-to-eat testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/lumacert-labs/industries/food-manufacturing — Food manufacturing testing | Lumacert Labs
